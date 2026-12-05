@@ -1,0 +1,13 @@
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icons/remontada_logo_main.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#0B1020"
+  adaptive_icon_foreground: "assets/icons/remontada_logo_main.png"
+  web:
+    generate: true
+    image_path: "assets/icons/remontada_logo_main.png"
+    background_color: "#0B1020"
+    theme_color: "#16A34A"

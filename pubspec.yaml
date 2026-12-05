@@ -1,0 +1,80 @@
+name: remontada_app
+description: "REMONTADA - Modern football pitch discovery and booking platform."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & DI
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Design System & UI
+  flutter_native_splash: ^2.4.6
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+  cached_network_image: ^3.4.1
+  flutter_svg: ^2.0.17
+  device_preview: 1.2.0
+
+  # Networking
+  dio: ^5.8.0
+  pretty_dio_logger: ^1.4.0
+  connectivity_plus: ^6.1.3
+
+  # Storage
+  shared_preferences: ^2.5.3
+  flutter_secure_storage: ^9.2.4
+
+  # Services & Utilities
+  geolocator: ^13.0.2
+  intl: any
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  google_sign_in: ^7.2.0
+  cloud_firestore: ^7.2.0
+  firebase_messaging: ^17.1.0
+  supabase_flutter: ^2.18.3
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+  build_runner: ^2.4.15
+  riverpod_generator: ^2.6.3
+  freezed: ^2.5.8
+  json_serializable: ^6.9.4
+  custom_lint: ^0.7.3
+  riverpod_lint: ^2.6.3
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+    - assets/icons/
+
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700

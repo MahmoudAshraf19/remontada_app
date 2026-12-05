@@ -1,0 +1,48 @@
+{
+  "@@locale": "en",
+  "appName": "REMONTADA",
+  "@appName": {
+    "description": "Application brand name"
+  },
+  "appTagline": "Discover & book football pitches near you",
+  "splashTitle": "Remontada",
+  "splashTagline": "The match isn't over yet",
+  "welcomeHeadline": "Play Your Next Match",
+  "welcomeSubtitle": "Enterprise-grade foundation for pitch discovery, instant bookings, and match organization.",
+  "themeSectionTitle": "Appearance",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "languageSectionTitle": "Language",
+  "languageSystem": "System",
+  "languageEnglish": "English",
+  "languageArabic": "العربية",
+  "designSystemShowcase": "Design System",
+  "typographyShowcase": "Typography Hierarchy",
+  "buttonsShowcase": "Action Buttons",
+  "primaryAction": "Book a Pitch",
+  "secondaryAction": "Find Teammates",
+  "outlinedAction": "Explore Facilities",
+  "searchPitchesHint": "Search pitches, districts, or clubs...",
+  "samplePitchTitle": "Camp Nou Arena 5v5",
+  "samplePitchLocation": "New Cairo • Floodlit Turf",
+  "samplePitchPrice": "{price} / hr",
+  "@samplePitchPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "statusReady": "Foundation Ready",
+  "retry": "Retry",
+  "errorGenericTitle": "Something went wrong",
+  "emptyStateTitle": "Nothing here yet",
+  "notFoundTitle": "Page Not Found",
+  "notFoundMessage": "The requested route could not be found.",
+  "goHome": "Back to Home",
+  "navHome": "Home",
+  "navDiscover": "Discover",
+  "navBookings": "Bookings",
+  "navProfile": "Profile"
+}

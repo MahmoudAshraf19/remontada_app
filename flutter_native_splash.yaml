@@ -1,0 +1,7 @@
+flutter_native_splash:
+  color: "#0B1020"
+  color_dark: "#0B1020"
+  fullscreen: true
+  android_12:
+    color: "#0B1020"
+    image: assets/images/splash_blank.png
